@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RETRO MAZE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game-container">
+    <h1>RETRO MAZE</h1>
+    <p>ゴールを目指して迷路を進もう！</p>
+
+    <div class="info">
+      <span>STEPS: <span id="steps">0</span></span>
+      <span id="status">FIND THE EXIT!</span>
+    </div>
+
+    <div id="maze" aria-label="迷路"></div>
+
+    <div class="controls">
+      <button class="up" data-dir="up">▲</button>
+      <div>
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+
+    <button id="reset">RESTART</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
